@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>/ENN — Kenneth Hunat</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Kenneth Hunat — Web Developer. Portfolio, projects, and contact.">
+
+	<!-- Google Fonts (Montserrat) -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="assets/styles/style.css">
+</head>
+<body>
+	<a class="skip-link" href="#home">Skip to content</a>
+
+	<canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+	<header class="header">
+		<nav class="nav" aria-label="Primary">
+			<a href="#home" class="logo">/ENN</a>
+			<button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+				<span class="nav-toggle-bar"></span>
+				<span class="nav-toggle-bar"></span>
+				<span class="nav-toggle-bar"></span>
+			</button>
+			<ul class="nav-menu" id="nav-menu">
+				<li><a href="#home" class="nav-link">Home</a></li>
+				<li><a href="#projects" class="nav-link">Projects</a></li>
+				<li><a href="#about" class="nav-link">About</a></li>
+				<li><a href="#skills" class="nav-link">Skills</a></li>
+				<li><a href="#contact" class="nav-link">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+		<!-- ============ HOME ============ -->
+		<section class="home" id="home">
+			<div class="home-inner">
+				<p class="home-greeting">Hello</p>
+				<h1 class="home-title">I'm <span class="accent">ENN</span></h1>
+				<!-- TODO(kenn): update your tagline if you want something more specific -->
+				<p class="home-role">A Web Developer</p>
+				<a href="#projects" class="btn btn-primary">View my work</a>
+			</div>
+		</section>
+
+		<!-- ============ PROJECTS ============ -->
+		<section class="section projects" id="projects">
+			<header class="section-head" data-reveal>
+				<h2>Projects</h2>
+				<p>Check out what I've been working on lately:</p>
+			</header>
+
+			<div class="project-grid">
+				<!-- Project card -->
+				<article class="project-card" data-reveal>
+					<div class="project-media">
+						<img src="assets/images/docuquery.png" alt="Screenshot of the DocuQuery document Q&amp;A app" loading="lazy">
+					</div>
+					<div class="project-body">
+						<h3>DocuQuery</h3>
+						<p>An LLM-powered document Q&amp;A app: upload a document for an AI summary, extract schema-validated structured data, and ask questions answered from the document via retrieval-augmented generation with citations. Built with prompt-injection defense and validated model outputs.</p>
+						<ul class="project-stack">
+							<li>Next.js</li><li>TypeScript</li><li>Claude API</li><li>Voyage AI</li><li>RAG</li><li>Zod</li><li>Vercel</li>
+						</ul>
+						<div class="project-links">
+							<a href="https://docuquery-app-mu.vercel.app" target="_blank" rel="noopener" class="btn btn-primary">Visit</a>
+							<a href="https://github.com/enn05/docuquery-app" target="_blank" rel="noopener" class="btn btn-ghost">Source</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- Project card -->
+				<article class="project-card" data-reveal>
+					<div class="project-media">
+						<img src="assets/images/dancebooking.png" alt="Screenshot of the Dance Class Booking app" loading="lazy">
+					</div>
+					<div class="project-body">
+						<h3>Dance Class Booking App</h3>
+						<p>A full-stack class-booking platform for a dance group — browse schedules, reserve spots, and manage sessions with secure login.</p>
+						<ul class="project-stack">
+							<li>MongoDB</li><li>Express</li><li>React</li><li>Node</li><li>JWT</li><li>Heroku</li>
+						</ul>
+						<div class="project-links">
+							<a href="https://dancestyler.netlify.com/" target="_blank" rel="noopener" class="btn btn-primary">Visit</a>
+							<a href="https://gitlab.com/enn05/capstone3" target="_blank" rel="noopener" class="btn btn-ghost">Source</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- Project card -->
+				<article class="project-card" data-reveal>
+					<div class="project-media">
+						<img src="assets/images/insane.png" alt="Screenshot of the Insane Lmtd clothing website" loading="lazy">
+					</div>
+					<div class="project-body">
+						<h3>Insane Lmtd Clothing</h3>
+						<p>A storefront for a small urban streetwear label selling shirts, caps, bags and more, with scroll-driven reveals and a responsive layout.</p>
+						<ul class="project-stack">
+							<li>HTML</li><li>CSS</li><li>Bootstrap</li><li>AOS</li>
+						</ul>
+						<div class="project-links">
+							<a href="https://enn05.gitlab.io/capstone-1" target="_blank" rel="noopener" class="btn btn-primary">Visit</a>
+							<a href="https://gitlab.com/enn05/capstone-1" target="_blank" rel="noopener" class="btn btn-ghost">Source</a>
+						</div>
+					</div>
+				</article>
+
+				<!--
+				PROJECT TEMPLATE — copy this whole <article> block to add a new project.
+				Drop the screenshot into assets/images/ and update the src/alt/text/links.
+
+				<article class="project-card" data-reveal>
+					<div class="project-media">
+						<img src="assets/images/YOUR-IMAGE.png" alt="Screenshot of YOUR PROJECT" loading="lazy">
+					</div>
+					<div class="project-body">
+						<h3>Project title</h3>
+						<p>One or two sentences describing what it does.</p>
+						<ul class="project-stack">
+							<li>Tech</li><li>Tech</li><li>Tech</li>
+						</ul>
+						<div class="project-links">
+							<a href="#" target="_blank" rel="noopener" class="btn btn-primary">Visit</a>
+							<a href="#" target="_blank" rel="noopener" class="btn btn-ghost">Source</a>
+						</div>
+					</div>
+				</article>
+				-->
+			</div>
+		</section>
+
+		<!-- ============ ABOUT ============ -->
+		<section class="section about" id="about">
+			<div class="section-head" data-reveal>
+				<h2>About Me</h2>
+				<!-- TODO(kenn): replace this bio with your updated version -->
+				<p class="about-content">I'm Kenneth from Silang, Cavite. I came from a technical-support background and I'm now building a career as a Web Developer to keep expanding what I can create.</p>
+			</div>
+		</section>
+
+		<!-- ============ SKILLS ============ -->
+		<section class="section skills" id="skills">
+			<div class="section-head" data-reveal>
+				<h2>Skills</h2>
+				<p>My current technology stack:</p>
+			</div>
+			<!-- TODO(kenn): add or remove skills here as your stack changes -->
+			<ul class="skill-list" data-reveal>
+				<li class="skill">HTML</li>
+				<li class="skill">CSS</li>
+				<li class="skill">JavaScript</li>
+				<li class="skill">TypeScript</li>
+				<li class="skill">Bootstrap</li>
+				<li class="skill">Tailwind CSS</li>
+				<li class="skill">React</li>
+				<li class="skill">Next.js</li>
+				<li class="skill">Node.js</li>
+				<li class="skill">Python</li>
+				<li class="skill">Django</li>
+				<li class="skill">Claude API</li>
+				<li class="skill">RAG</li>
+				<li class="skill">Zod</li>
+				<li class="skill">MySQL</li>
+				<li class="skill">MongoDB</li>
+				<li class="skill">Vercel</li>
+				<li class="skill">Heroku</li>
+			</ul>
+		</section>
+
+		<!-- ============ CONTACT ============ -->
+		<section class="section contact" id="contact">
+			<div class="section-head" data-reveal>
+				<h2>Contact Me</h2>
+				<p>You can reach me at:</p>
+				<!-- TODO(kenn): update your email and social links below -->
+				<a class="contact-email" href="mailto:kenneth.hunat@gmail.com">kenneth.hunat@gmail.com</a>
+
+				<div class="social-links">
+					<a href="https://gitlab.com/enn05" target="_blank" rel="noopener" aria-label="GitLab">
+						<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M23.955 13.587l-1.342-4.135-2.664-8.189a.455.455 0 0 0-.867 0L16.418 9.45H7.582L4.919 1.263a.455.455 0 0 0-.867 0L1.386 9.452.044 13.587a.924.924 0 0 0 .331 1.023L12 23.054l11.625-8.443a.92.92 0 0 0 .33-1.024"/></svg>
+					</a>
+					<!-- TODO(kenn): add your GitHub link once the repo is up -->
+					<a href="https://github.com/enn05" target="_blank" rel="noopener" aria-label="GitHub">
+						<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.4 1.24-3.24-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.24a11.5 11.5 0 0 1 6 0c2.29-1.56 3.3-1.24 3.3-1.24.65 1.66.24 2.88.12 3.18.77.84 1.23 1.92 1.23 3.24 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5"/></svg>
+					</a>
+					<a href="https://www.linkedin.com/in/kenneth-hunat/" target="_blank" rel="noopener" aria-label="LinkedIn">
+						<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zm1.78 13.02H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+					</a>
+					<a href="https://www.facebook.com/niineetz" target="_blank" rel="noopener" aria-label="Facebook">
+						<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<p>&copy; <span id="year"></span> Kenneth Hunat</p>
+	</footer>
+
+	<script src="assets/scripts/app.js"></script>
+</body>
+</html>
